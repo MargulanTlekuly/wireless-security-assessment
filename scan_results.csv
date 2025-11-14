@@ -1,0 +1,12 @@
+SSID;BSSID;Channel;Signal;Security;Frequency Band;Security Rating;Reasoning
+Maks;20:98:d8:0a:75:3e;11;94%;WPA2-Personal;2.4 GHz;Medium;Uses WPA2 which is a strong standard, but PSK is vulnerable to offline dictionary attacks if the passphrase is weak
+Aidana;20:98:d8:33:d8:be;5;82%;WPA2-Personal;2.4 GHz;Medium;Uses WPA2, but the pre-shared key (PSK) can be targeted by attackers with powerful computers and large wordlists
+Aidana ;20:98:d8:33:d8:c0;36;86%;WPA2-Personal;5 GHz;Medium;"Same vulnerability as its 2.4 GHz counterpart; security relies entirely on the strength of the shared password"
+Kalamkas ;c0:c9:e3:56:8d:f9;10;78%;WPA2-Personal;2.4 GHz;Medium;Standard WPA2-PSK implementation. Secure against casual attackers, but not against a determined attacker
+AliD;c0:c9:e3:56:4e:18;3;68%;WPA2-Personal;2.4 GHz;Medium;Relies on WPA2-PSK. Vulnerable to KRACK attacks if client devices and the router are not fully patched
+Nursultan;e4:4e:12:58:ff:e1;9;62%;WPA2-Personal;2.4 GHz;Medium;While using the modern 802.11ax standard, the authentication method is still PSK, which is a known weak point
+MAUNFELD;20:98:d8:1d:0c:eb;11;46%;WPA2-Personal;2.4 GHz;Medium;A standard residential setup. Its security is only as strong as its password
+Maks_5G;20:98:d8:0a:75:3f;40;44%;WPA2-Personal;5 GHz;Medium;Using the 5 GHz band does not change the cryptographic vulnerabilities of WPA2-Personal
+ Beeline_3213A3;7c:f1:7e:32:13:a3;13;16%;WPA2-Personal;2.4 GHz;Medium;This network also has a default SSID pattern, which is an additional, non-encryption-related vulnerability
+Nursultan_5G;e4:4e:12:58:ff:e2;48;24%;WPA2-Personal;5 GHz;Medium;The use of 802.11ax improves speed and efficiency but does not fix the underlying issues of WPA2-PSK
+ Aruzhan;20:98:d8:12:b3:43;36;24%;WPA2-Personal;5 GHz;Medium;Typical WPA2 network, secure for general use but vulnerable to targeted attacks on the pre-shared key
